@@ -142,7 +142,7 @@ A lightweight code/snippet application focused on building a clean Go + PostgreS
 
 **Go · PostgreSQL · pgxpool**
 
-→ [View repository](https://github.com/Venkat1abhinav/codebox)
+→ [View repository](https://github.com/Venkat1abhinav/snippets)
 
 ---
 
